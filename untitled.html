@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine Note</title>
+</head>
+<body>
+    <h2>Happy rose day 🌹</h2>
+    <input type="text" id="name" placeholder="piyu">
+    <button onclick="sendNote()">भेजें</button>
+
+    <script>
+        function sendNote() {
+            let name = document.getElementById('name').value;
+            let message = "Valentine का प्यार, " + name;
+            window.location.href = "https://example.com/send?note=" + encodeURIComponent(message);
+        }
+    </script>
+</body>
+</html>
